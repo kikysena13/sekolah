@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" role="img" aria-labelledby="title description">
+  <title id="title">Sistem Informasi Manajemen Sekolah</title>
+  <desc id="description">Banner biru dengan ilustrasi sekolah dan ornamen bergerak.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#101d43"/>
+      <stop offset="0.55" stop-color="#233f8b"/>
+      <stop offset="1" stop-color="#3974bd"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7dd3fc" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#dbeafe" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#7dd3fc" stop-opacity="0"/>
+      <animate attributeName="x1" values="-1;1;-1" dur="9s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="0;2;0" dur="9s" repeatCount="indefinite"/>
+    </linearGradient>
+    <pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse">
+      <path d="M42 0H0V42" fill="none" stroke="#fff" stroke-opacity="0.055" stroke-width="1"/>
+    </pattern>
+    <filter id="glow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="7" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <rect width="1200" height="360" rx="28" fill="url(#background)"/>
+  <rect width="1200" height="360" rx="28" fill="url(#grid)"/>
+  <rect width="1200" height="360" rx="28" fill="url(#shine)" opacity="0.18"/>
+
+  <circle cx="1020" cy="170" r="132" fill="#8bd8ff" opacity="0.08"/>
+  <circle cx="1095" cy="72" r="7" fill="#c6f6ff" filter="url(#glow)">
+    <animate attributeName="cy" values="72;54;72" dur="3.8s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.45;1;0.45" dur="3.8s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="905" cy="260" r="5" fill="#ffd98e">
+    <animate attributeName="cy" values="260;244;260" dur="4.6s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.35;0.9;0.35" dur="4.6s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="1140" cy="260" r="4" fill="#c6f6ff">
+    <animate attributeName="cy" values="260;275;260" dur="3.2s" repeatCount="indefinite"/>
+  </circle>
+
+  <g transform="translate(825 70)">
+    <circle cx="150" cy="116" r="112" fill="#fff" opacity="0.07"/>
+    <circle cx="150" cy="116" r="91" fill="none" stroke="#d7efff" stroke-opacity="0.22" stroke-width="1.5" stroke-dasharray="4 9">
+      <animateTransform attributeName="transform" type="rotate" from="0 150 116" to="360 150 116" dur="38s" repeatCount="indefinite"/>
+    </circle>
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 -7;0 0" dur="4s" repeatCount="indefinite"/>
+      <path d="M76 128 150 73l74 55v78H76z" fill="#f7fbff" stroke="#b8d5fa" stroke-width="3" stroke-linejoin="round"/>
+      <path d="M63 131 150 65l87 66" fill="none" stroke="#ffd98e" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M137 153h27v53h-27z" fill="#233f8b"/>
+      <path d="M96 143h22v22H96zm86 0h22v22h-22z" fill="#8bd8ff"/>
+      <path d="M106 204h88" stroke="#d4e5fc" stroke-width="5" stroke-linecap="round"/>
+      <path d="M112 92h10v20h-10zm66 0h10v20h-10z" fill="#ffd98e"/>
+      <path d="M150 44v20M140 54h20" stroke="#ffd98e" stroke-width="4" stroke-linecap="round"/>
+    </g>
+    <circle cx="69" cy="90" r="5" fill="#ffd98e">
+      <animate attributeName="r" values="3;6;3" dur="2.8s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="234" cy="188" r="4" fill="#8bd8ff">
+      <animate attributeName="r" values="4;7;4" dur="3.4s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <g fill="#fff" font-family="Inter, Segoe UI, Arial, sans-serif">
+    <text x="78" y="106" fill="#b9d8ff" font-size="15" font-weight="700" letter-spacing="3">PORTAL SEKOLAH · SISTEM INFORMASI</text>
+    <text x="74" y="169" font-size="45" font-weight="750">Belajar dengan hati.</text>
+    <text x="74" y="222" font-size="45" font-weight="750">Bertumbuh bersama.</text>
+    <text x="78" y="270" fill="#d9e8ff" font-size="18">Portal informasi dan fondasi manajemen sekolah.</text>
+  </g>
+  <rect x="78" y="300" width="70" height="4" rx="2" fill="#ffd98e">
+    <animate attributeName="width" values="70;110;70" dur="4s" repeatCount="indefinite"/>
+  </rect>
+</svg>
