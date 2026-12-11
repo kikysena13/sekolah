@@ -1,0 +1,167 @@
+<mxfile host="65bd71144e">
+    <diagram id="mapping-chart-berjalan" name="Mapping Chart Berjalan">
+        <mxGraphModel dx="777" dy="480" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1400" pageHeight="1200" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="title" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#eef3ff;strokeColor=#233f8b;fontSize=20;fontStyle=1;fontColor=#182b50;" value="MAPPING CHART BERJALAN (AS-IS) — Sistem Informasi Manajemen Sekolah" vertex="1">
+                    <mxGeometry height="55" width="1320" x="30" y="25" as="geometry"/>
+                </mxCell>
+                <mxCell id="lane-visitor" parent="1" style="swimlane;html=1;startSize=42;horizontal=0;fillColor=#f4f7fc;swimlaneFillColor=#e6edf9;strokeColor=#7c91b4;fontSize=16;fontStyle=1;" value="" vertex="1">
+                    <mxGeometry height="1050" width="390" x="30" y="95" as="geometry"/>
+                </mxCell>
+                <mxCell id="login-choice" parent="lane-visitor" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#607da8;fontSize=14;" value="Memilih Masuk untuk staf" vertex="1">
+                    <mxGeometry height="60" width="226" x="150" y="462" as="geometry"/>
+                </mxCell>
+                <mxCell id="credentials" parent="lane-visitor" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#607da8;fontSize=14;" value="Mengisi email dan kata sandi" vertex="1">
+                    <mxGeometry height="60" width="250" x="126" y="655" as="geometry"/>
+                </mxCell>
+                <mxCell id="forgot-choice" parent="lane-visitor" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#607da8;fontSize=14;" value="Memilih Lupa kata sandi?" vertex="1">
+                    <mxGeometry height="60" width="250" x="126" y="873" as="geometry"/>
+                </mxCell>
+                <mxCell id="choice" parent="lane-visitor" style="rhombus;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#607da8;fontSize=14;" value="Pilih aktivitas" vertex="1">
+                    <mxGeometry height="80" width="120" x="203" y="260" as="geometry"/>
+                </mxCell>
+                <mxCell id="e6" edge="1" parent="lane-visitor" source="choice" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#425d86;fontSize=12;" target="login-choice" value="Masuk staf">
+                    <mxGeometry relative="1" x="-0.0984" y="-3" as="geometry">
+                        <mxPoint as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="lane-frontend" parent="1" style="swimlane;html=1;startSize=42;horizontal=0;fillColor=#f8fbff;swimlaneFillColor=#dce9f7;strokeColor=#7c91b4;fontSize=16;fontStyle=1;" value="" vertex="1">
+                    <mxGeometry height="1050" width="500" x="420" y="95" as="geometry"/>
+                </mxCell>
+                <mxCell id="browse" parent="lane-frontend" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#607da8;fontSize=14;" value="Menjelajahi profil, program, fasilitas, berita, atau pendaftaran" vertex="1">
+                    <mxGeometry height="80" width="320" x="90" y="260" as="geometry"/>
+                </mxCell>
+                <mxCell id="browse-render" parent="lane-frontend" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#607da8;fontSize=14;" value="Menampilkan konten informasi publik" vertex="1">
+                    <mxGeometry height="65" width="320" x="90" y="385" as="geometry"/>
+                </mxCell>
+                <mxCell id="e5" edge="1" parent="lane-frontend" source="browse" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#425d86;" target="browse-render">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="login-page" parent="lane-frontend" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#607da8;fontSize=14;" value="Membuka halaman /login" vertex="1">
+                    <mxGeometry height="60" width="270" x="140" y="545" as="geometry"/>
+                </mxCell>
+                <mxCell id="render-home" parent="lane-frontend" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#607da8;fontSize=14;" value="Memuat halaman Beranda dan menampilkan informasi sekolah" vertex="1">
+                    <mxGeometry height="75" width="320" x="120" y="125.5" as="geometry"/>
+                </mxCell>
+                <mxCell id="submit-login" parent="lane-frontend" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#607da8;fontSize=14;" value="Menekan tombol Masuk" vertex="1">
+                    <mxGeometry height="60" width="170" x="60" y="655" as="geometry"/>
+                </mxCell>
+                <mxCell id="Inchlv9smXulsjLdiTjm-3" edge="1" parent="lane-frontend" source="login-page" style="rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#425d86;fontSize=12;edgeStyle=orthogonalEdgeStyle;" target="submit-login" value="">
+                    <mxGeometry relative="1" x="-0.6434" y="-30" as="geometry">
+                        <mxPoint as="offset"/>
+                        <Array as="points"/>
+                        <mxPoint x="275" y="605" as="sourcePoint"/>
+                        <mxPoint x="-139" y="873" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="login-unavailable" parent="lane-frontend" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff4e5;strokeColor=#d99a32;fontSize=14;" value="Menampilkan pesan: layanan masuk belum terhubung ke server" vertex="1">
+                    <mxGeometry height="80" width="340" x="80" y="765" as="geometry"/>
+                </mxCell>
+                <mxCell id="e10" edge="1" parent="lane-frontend" source="submit-login" style="rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#425d86;">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="145" y="755" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="lane-backend" parent="1" style="swimlane;html=1;startSize=42;horizontal=0;fillColor=#f5f9f6;swimlaneFillColor=#e1eee6;strokeColor=#7c91b4;fontSize=16;fontStyle=1;" value="" vertex="1">
+                    <mxGeometry height="1050" width="430" x="920" y="95" as="geometry"/>
+                </mxCell>
+                <mxCell id="header-visitor" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;strokeColor=none;fillColor=none;fontSize=16;fontStyle=1;fontColor=#182b50;" value="Pengunjung / Staf" vertex="1">
+                    <mxGeometry height="42" width="390" x="30" y="95" as="geometry"/>
+                </mxCell>
+                <mxCell id="header-frontend" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;strokeColor=none;fillColor=none;fontSize=16;fontStyle=1;fontColor=#182b50;" value="Frontend Web (React)" vertex="1">
+                    <mxGeometry height="42" width="500" x="420" y="95" as="geometry"/>
+                </mxCell>
+                <mxCell id="header-backend" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;strokeColor=none;fillColor=none;fontSize=16;fontStyle=1;fontColor=#182b50;" value="Backend API (Express)" vertex="1">
+                    <mxGeometry height="42" width="430" x="920" y="95" as="geometry"/>
+                </mxCell>
+                <mxCell id="start" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#ffffff;strokeColor=#233f8b;fontSize=14;fontStyle=1;" value="Mulai" vertex="1">
+                    <mxGeometry height="45" width="100" x="175" y="165" as="geometry"/>
+                </mxCell>
+                <mxCell id="open-site" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#607da8;fontSize=14;" value="Membuka portal sekolah" vertex="1">
+                    <mxGeometry height="60" width="250" x="100" y="228" as="geometry"/>
+                </mxCell>
+                <mxCell id="forgot-page" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#607da8;fontSize=14;" value="Membuka /forgot-password, mengisi email, lalu mengirim permintaan" vertex="1">
+                    <mxGeometry height="75" width="340" x="500" y="960" as="geometry"/>
+                </mxCell>
+                <mxCell id="forgot-unavailable" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff4e5;strokeColor=#d99a32;fontSize=14;" value="Menampilkan pesan: layanan pemulihan kata sandi belum terhubung" vertex="1">
+                    <mxGeometry height="70" width="340" x="500" y="1050" as="geometry"/>
+                </mxCell>
+                <mxCell id="api-running" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#678e73;fontSize=14;" value="API berjalan pada port konfigurasi (default 3000)" vertex="1">
+                    <mxGeometry height="65" width="310" x="980" y="240" as="geometry"/>
+                </mxCell>
+                <mxCell id="api-root" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#678e73;fontSize=14;" value="GET / — informasi API aktif" vertex="1">
+                    <mxGeometry height="60" width="310" x="980" y="365" as="geometry"/>
+                </mxCell>
+                <mxCell id="api-health" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#678e73;fontSize=14;" value="GET /api/health — status OK" vertex="1">
+                    <mxGeometry height="60" width="310" x="980" y="475" as="geometry"/>
+                </mxCell>
+                <mxCell id="api-note" parent="1" style="shape=note;whiteSpace=wrap;html=1;size=18;fillColor=#fff8d6;strokeColor=#c9a83b;fontSize=13;" value="API berjalan terpisah dari alur pengguna. Login dan pemulihan kata sandi hanya menampilkan pesan di frontend; keduanya belum memanggil backend." vertex="1">
+                    <mxGeometry height="125" width="330" x="970" y="620" as="geometry"/>
+                </mxCell>
+                <mxCell id="end" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#ffffff;strokeColor=#233f8b;fontSize=14;fontStyle=1;" value="Selesai" vertex="1">
+                    <mxGeometry height="45" width="100" x="72" y="1094" as="geometry"/>
+                </mxCell>
+                <mxCell id="e1" edge="1" parent="1" source="start" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#425d86;" target="open-site">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e2" edge="1" parent="1" source="open-site" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#425d86;" target="render-home">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e3" edge="1" parent="1" source="render-home" style="rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#425d86;edgeStyle=orthogonalEdgeStyle;" target="choice">
+                    <mxGeometry relative="1" x="-0.055" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="700" y="320"/>
+                            <mxPoint x="293" y="320"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e4" edge="1" parent="1" source="choice" style="rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#425d86;fontSize=12;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="browse" value="Jelajah informasi">
+                    <mxGeometry relative="1" x="0.2357" y="15" as="geometry">
+                        <mxPoint as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e7" edge="1" parent="1" source="login-choice" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#425d86;" target="login-page">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e8" edge="1" parent="1" source="login-page" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#425d86;" target="credentials">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e9" edge="1" parent="1" source="credentials" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#425d86;" target="submit-login">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e11" edge="1" parent="1" source="submit-login" style="rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#425d86;fontSize=12;edgeStyle=orthogonalEdgeStyle;" target="forgot-choice" value="Pemulihan akun">
+                    <mxGeometry relative="1" x="-0.83" y="55" as="geometry">
+                        <mxPoint as="offset"/>
+                        <Array as="points">
+                            <mxPoint x="695" y="820"/>
+                            <mxPoint x="281" y="820"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e12" edge="1" parent="1" source="forgot-choice" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#425d86;" target="forgot-page">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e13" edge="1" parent="1" source="forgot-page" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#425d86;" target="forgot-unavailable">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e14" edge="1" parent="1" source="api-running" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#678e73;" target="api-root">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e15" edge="1" parent="1" source="api-running" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#678e73;" target="api-health">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e16" edge="1" parent="1" source="browse-render" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#425d86;" target="end">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e17" edge="1" parent="1" source="login-unavailable" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#425d86;" target="end">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e18" edge="1" parent="1" source="forgot-unavailable" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#425d86;" target="end">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>

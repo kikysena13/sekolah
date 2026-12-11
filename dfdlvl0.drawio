@@ -1,0 +1,72 @@
+<mxfile host="65bd71144e">
+    <diagram id="dfd-level-0" name="DFD Level 0">
+        <mxGraphModel dx="658" dy="484" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="950" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="title" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;strokeColor=none;fillColor=none;fontSize=26;fontStyle=1;fontColor=#182b50;" value="DATA FLOW DIAGRAM (DFD) LEVEL 0" vertex="1">
+                    <mxGeometry height="45" width="820" x="390" y="20" as="geometry"/>
+                </mxCell>
+                <mxCell id="subtitle" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;strokeColor=none;fillColor=none;fontSize=19;fontColor=#425d86;" value="Sistem Informasi Manajemen SD Negeri 1 Natar" vertex="1">
+                    <mxGeometry height="32" width="820" x="390" y="62" as="geometry"/>
+                </mxCell>
+                <mxCell id="visitor" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f4f7fc;strokeColor=#233f8b;strokeWidth=2;fontSize=19;fontStyle=1;fontColor=#182b50;" value="PENGUNJUNG" vertex="1">
+                    <mxGeometry height="105" width="320" x="640" y="110" as="geometry"/>
+                </mxCell>
+                <mxCell id="admin" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f4f7fc;strokeColor=#233f8b;strokeWidth=2;fontSize=19;fontStyle=1;fontColor=#182b50;" value="ADMINISTRATOR" vertex="1">
+                    <mxGeometry height="175" width="250" x="70" y="395" as="geometry"/>
+                </mxCell>
+                <mxCell id="teacher" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f4f7fc;strokeColor=#233f8b;strokeWidth=2;fontSize=19;fontStyle=1;fontColor=#182b50;" value="GURU" vertex="1">
+                    <mxGeometry height="175" width="250" x="1280" y="395" as="geometry"/>
+                </mxCell>
+                <mxCell id="system" parent="1" style="rounded=1;arcSize=18;whiteSpace=wrap;html=1;fillColor=#eaf1ff;strokeColor=#233f8b;strokeWidth=3;fontSize=19;fontColor=#182b50;spacing=14;" value="0&lt;br&gt;&lt;b&gt;Sistem Informasi Manajemen&lt;br&gt;Sekolah SD Negeri 1 Natar&lt;/b&gt;&lt;br&gt;&lt;br&gt;Penyajian informasi publik&lt;br&gt;Pengelolaan data sekolah&lt;br&gt;Pencatatan dan pelaporan absensi" vertex="1">
+                    <mxGeometry height="295" width="490" x="555" y="335" as="geometry"/>
+                </mxCell>
+                <mxCell id="visitor-in" edge="1" parent="1" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;endSize=10;strokeColor=#29456f;strokeWidth=2.5;fontSize=15;fontColor=#263b5e;labelBackgroundColor=#ffffff;exitX=0.25;exitY=1;exitDx=0;exitDy=0;entryX=0.339;entryY=0.001;entryDx=0;entryDy=0;entryPerimeter=0;" value="Permintaan profil, program,&lt;br&gt;fasilitas, dan kontak">
+                    <mxGeometry relative="1" x="-0.5179" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="717.11" y="280"/>
+                        </Array>
+                        <mxPoint x="715.9999999999998" y="215" as="sourcePoint"/>
+                        <mxPoint x="717.1100000000001" y="335.29499999999996" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="visitor-out" edge="1" parent="1" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;endSize=10;strokeColor=#29456f;strokeWidth=2.5;fontSize=15;fontColor=#263b5e;labelBackgroundColor=#ffffff;entryX=0.75;entryY=1;entryDx=0;entryDy=0;" target="visitor" value="Informasi publik&lt;br&gt;sekolah">
+                    <mxGeometry relative="1" x="0.5058" as="geometry">
+                        <mxPoint x="880" y="330" as="sourcePoint"/>
+                        <mxPoint x="886.5" y="185" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="admin-in" edge="1" parent="1" source="admin" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;endSize=10;strokeColor=#29456f;strokeWidth=2.5;fontSize=15;fontColor=#263b5e;labelBackgroundColor=#ffffff;exitX=1;exitY=0.25;exitDx=0;exitDy=0;" value="Kredensial; data guru, siswa,&lt;br&gt;kelas, pengguna, tahun ajaran,&lt;br&gt;dan penempatan siswa">
+                    <mxGeometry relative="1" x="-0.0635" y="39" as="geometry">
+                        <mxPoint as="offset"/>
+                        <mxPoint x="320" y="396.0000000000001" as="sourcePoint"/>
+                        <mxPoint x="555" y="438.5" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="admin-out" edge="1" parent="1" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;endSize=10;strokeColor=#29456f;strokeWidth=2.5;fontSize=15;fontColor=#263b5e;labelBackgroundColor=#ffffff;exitX=0;exitY=0.75;exitDx=0;exitDy=0;entryX=1.001;entryY=0.919;entryDx=0;entryDy=0;entryPerimeter=0;" value="Status akses; hasil pengelolaan data;&lt;br&gt;monitoring dan laporan absensi">
+                    <mxGeometry relative="1" x="-0.0208" y="34" as="geometry">
+                        <mxPoint as="offset"/>
+                        <mxPoint x="555" y="520.2499999999998" as="sourcePoint"/>
+                        <mxPoint x="320.25" y="519.8249999999998" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="teacher-in" edge="1" parent="1" source="teacher" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;endSize=10;strokeColor=#29456f;strokeWidth=2.5;fontSize=15;fontColor=#263b5e;labelBackgroundColor=#ffffff;" target="system" value="Kredensial; permintaan kelas/siswa;&lt;br&gt;catatan kehadiran siswa">
+                    <mxGeometry relative="1" x="0.0213" y="-33" as="geometry">
+                        <mxPoint as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="teacher-out" edge="1" parent="1" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;endSize=10;strokeColor=#29456f;strokeWidth=2.5;fontSize=15;fontColor=#263b5e;labelBackgroundColor=#ffffff;" value="Status akses; daftar kelas/siswa;&lt;br&gt;konfirmasi absensi, riwayat,&lt;br&gt;dan laporan kelas">
+                    <mxGeometry relative="1" x="-0.0191" y="-39" as="geometry">
+                        <mxPoint as="offset"/>
+                        <mxPoint x="1045" y="520" as="sourcePoint"/>
+                        <mxPoint x="1280" y="521.5" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="scope-note" parent="1" style="shape=note;whiteSpace=wrap;html=1;size=18;fillColor=#fff8d6;strokeColor=#c9a83b;fontSize=15;fontColor=#574b28;" value="Batas cakupan: fitur laboratorium belum dimasukkan karena masih perlu konfirmasi." vertex="1">
+                    <mxGeometry height="85" width="740" x="430" y="745" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>
