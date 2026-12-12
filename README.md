@@ -18,12 +18,13 @@
 
 Proyek ini berisi portal publik sekolah, antarmuka autentikasi awal, API Express, dan rancangan skema basis data untuk pengembangan sistem manajemen sekolah.
 
-> **Status saat ini:** halaman publik serta tampilan login dan pemulihan kata sandi tersedia. Form autentikasi masih berupa demo UI; backend baru menyediakan endpoint informasi dan pemeriksaan kesehatan. Fitur login sungguhan, CRUD manajemen sekolah, dan koneksi backend ke MySQL belum diimplementasikan.
+> **Status saat ini:** halaman publik, autentikasi demo, dashboard Administrator, daftar modul Administrator, dashboard Guru, input absensi Guru, dashboard Petugas Laboratorium, dan layar shared tersedia. Backend baru menyediakan endpoint informasi dan pemeriksaan kesehatan; autentikasi sungguhan, CRUD, serta koneksi backend ke MySQL belum diimplementasikan.
 
 ## Yang tersedia
 
 - **Portal publik:** beranda, profil sekolah, program, fasilitas, berita, dan informasi pendaftaran.
 - **Antarmuka akun:** halaman masuk dan lupa kata sandi dengan pesan status demo.
+- **Aplikasi internal:** dashboard dan alur awal untuk Administrator, Guru, serta Petugas Laboratorium.
 - **Backend dasar:** endpoint `GET /` dan `GET /api/health`.
 - **Rancangan database:** tabel akun/role, data guru dan siswa, tahun ajaran, kelas, penempatan, absensi, notifikasi, audit, serta laboratorium, inventaris, peminjaman, pengembalian, dan jadwal.
 - **Tampilan responsif:** navigasi publik menyesuaikan layar kecil.
@@ -71,6 +72,23 @@ GET http://localhost:3000/api/health
 ```
 
 Backend saat ini belum menggunakan koneksi database. Variabel `PORT` dapat diatur melalui `backend/.env`; jika tidak diatur, port `3000` digunakan. Jangan memasukkan kredensial atau rahasia ke README.
+
+## Akun demo
+
+Semua akun demo menggunakan kata sandi `demo123`.
+
+| Peran | Email |
+| --- | --- |
+| Administrator | `admin@sekolah.test` |
+| Guru | `guru@sekolah.test` |
+| Petugas Laboratorium | `lab@sekolah.test` |
+
+Siapkan database dan akun demo dengan perintah:
+
+```powershell
+cd backend
+npm run db:seed
+```
 
 ## Database
 
@@ -120,7 +138,13 @@ npm run preview
 | `/` | Portal informasi publik |
 | `/login` | Form masuk demo |
 | `/forgot-password` | Form pemulihan akun demo |
-| Rute lainnya | Kembali menampilkan portal publik |
+| `/admin/dashboard` | Dashboard Administrator |
+| `/admin/students`, `/admin/teachers`, `/admin/classes` | Daftar data Administrator |
+| `/admin/academic-years`, `/admin/placements` | Tahun ajaran dan penempatan siswa |
+| `/admin/monitoring`, `/admin/reports`, `/admin/users` | Monitoring, laporan, dan pengguna |
+| `/teacher/dashboard`, `/teacher/attendance` | Dashboard dan input absensi Guru |
+| `/laboratory/dashboard` | Dashboard dasar Petugas Laboratorium |
+| `/shared/notifications`, `/shared/profile`, `/shared/settings` | Halaman shared |
 
 ## Catatan pengembangan
 
