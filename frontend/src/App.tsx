@@ -258,7 +258,7 @@ function AuthIllustration() {
   )
 }
 
-function AuthLayout({ children, page }: { children: ReactNode; page: 'login' | 'forgot' }) {
+function AuthLayout({ children, page }: { children: ReactNode; page: 'login' | 'forgot' | 'register' }) {
   return (
     <main className="auth-page">
       <section className={`auth-form-panel auth-form-${page}`}>
@@ -307,6 +307,85 @@ function LoginPage() {
         <button className="button button-primary auth-submit" type="submit">Masuk</button>
         {message && <p className="auth-message" role="status">{message}</p>}
       </form>
+      <p className="support-note">Belum punya akun? <Link to="/register">Daftar sebagai orang tua/wali</Link></p>
+    </AuthLayout>
+  )
+}
+
+function RegisterPage() {
+  const [message, setMessage] = useState('')
+  const [isSuccess, setIsSuccess] = useState(false)
+  const [isSubmitting, setIsSubmitting] = useState(false)
+
+  async function handleSubmit(event: FormEvent<HTMLFormElement>) {
+    event.preventDefault()
+    setMessage('')
+    setIsSuccess(false)
+
+    const form = event.currentTarget
+    const formData = new FormData(form)
+    const password = String(formData.get('password') ?? '')
+    const passwordConfirmation = String(formData.get('password-confirmation') ?? '')
+
+    if (password !== passwordConfirmation) {
+      setMessage('Konfirmasi kata sandi tidak sama.')
+      return
+    }
+
+    setIsSubmitting(true)
+    try {
+      const response = await fetch('/api/auth/register', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          fullName: formData.get('fullName'),
+          email: formData.get('email'),
+          password,
+        }),
+      })
+      let result: { message?: string }
+      try {
+        result = await response.json() as { message?: string }
+      } catch {
+        throw new Error('Server memberikan respons yang tidak dapat dibaca.')
+      }
+
+      if (!response.ok) {
+        throw new Error(result.message || 'Pendaftaran akun gagal.')
+      }
+
+      setIsSuccess(true)
+      setMessage(result.message || 'Akun berhasil didaftarkan.')
+      form.reset()
+    } catch (error) {
+      setMessage(error instanceof Error ? error.message : 'Terjadi kesalahan saat mendaftar.')
+    } finally {
+      setIsSubmitting(false)
+    }
+  }
+
+  return (
+    <AuthLayout page="register">
+      <div className="auth-heading">
+        <span className="section-kicker">PENDAFTARAN AKUN</span>
+        <h1>Buat akun orang tua/wali.</h1>
+        <p>Daftarkan akun untuk terhubung dengan informasi sekolah.</p>
+      </div>
+      <form className="auth-form register-form" onSubmit={handleSubmit}>
+        <label htmlFor="register-name">Nama lengkap</label>
+        <input id="register-name" name="fullName" type="text" placeholder="Nama lengkap" autoComplete="name" maxLength={160} required />
+        <label htmlFor="register-email">Alamat email</label>
+        <input id="register-email" name="email" type="email" placeholder="nama@contoh.com" autoComplete="email" maxLength={254} required />
+        <label htmlFor="register-password">Kata sandi</label>
+        <input id="register-password" name="password" type="password" placeholder="Minimal 8 karakter" autoComplete="new-password" minLength={8} maxLength={128} required />
+        <label htmlFor="register-password-confirmation">Konfirmasi kata sandi</label>
+        <input id="register-password-confirmation" name="password-confirmation" type="password" placeholder="Ulangi kata sandi" autoComplete="new-password" minLength={8} maxLength={128} required />
+        <button className="button button-primary auth-submit" type="submit" disabled={isSubmitting}>
+          {isSubmitting ? 'Mendaftarkan...' : 'Daftar'}
+        </button>
+        {message && <p className={`auth-message${isSuccess ? ' auth-message-success' : ''}`} role={isSuccess ? 'status' : 'alert'}>{message}</p>}
+      </form>
+      <p className="support-note">Sudah punya akun? <Link to="/login">Kembali ke halaman masuk</Link></p>
     </AuthLayout>
   )
 }
@@ -340,13 +419,14 @@ function ForgotPasswordPage() {
 
 function AppRoutes() {
   const location = useLocation()
-  const isAuthPage = location.pathname === '/login' || location.pathname === '/forgot-password'
+  const isAuthPage = location.pathname === '/login' || location.pathname === '/forgot-password' || location.pathname === '/register'
 
   return (
     <div className={isAuthPage ? 'app-shell auth-shell' : 'app-shell'}>
       <Routes>
         <Route path="/" element={<VisitorHome />} />
         <Route path="/login" element={<LoginPage />} />
+        <Route path="/register" element={<RegisterPage />} />
         <Route path="/forgot-password" element={<ForgotPasswordPage />} />
         <Route path="*" element={<VisitorHome />} />
       </Routes>

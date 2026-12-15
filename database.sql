@@ -727,7 +727,8 @@ CREATE TABLE IF NOT EXISTS lab_schedules (
 INSERT IGNORE INTO roles (role_code, role_name, description) VALUES
   ('admin', 'Administrator', 'Mengelola data dan pengaturan sekolah'),
   ('teacher', 'Guru', 'Mengelola kelas dan absensi yang ditugaskan'),
-  ('lab_officer', 'Petugas Laboratorium', 'Mengelola layanan laboratorium');
+  ('lab_officer', 'Petugas Laboratorium', 'Mengelola layanan laboratorium'),
+  ('guardian', 'Orang Tua/Wali', 'Akun pendaftaran mandiri untuk orang tua atau wali siswa');
 
 INSERT IGNORE INTO permissions (permission_code, permission_name) VALUES
   ('dashboard.view', 'Melihat dashboard'),
